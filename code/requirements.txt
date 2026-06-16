@@ -1,0 +1,10 @@
+pdfplumber>=0.11.0
+requests>=2.31.0
+pm4py>=2.7.0
+streamlit>=1.30.0
+pyvis>=0.3.2
+folium>=0.15.0
+networkx>=3.2
+pandas>=2.1.0
+lxml>=5.1.0
+streamlit-agraph>=0.0.45

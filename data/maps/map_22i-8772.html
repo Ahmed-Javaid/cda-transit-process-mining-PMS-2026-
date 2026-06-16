@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_24fb4aa74f5974391109bceabd2f1667 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_24fb4aa74f5974391109bceabd2f1667" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_24fb4aa74f5974391109bceabd2f1667 = L.map(
+                "map_24fb4aa74f5974391109bceabd2f1667",
+                {
+                    center: [33.6766, 73.0033],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_615bde54bb17b05e655fc0d373be5daf = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_615bde54bb17b05e655fc0d373be5daf.addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+            var marker_098ed0c6e4f6f633b3828d07a516faf6 = L.marker(
+                [33.6552, 73.0152],
+                {
+}
+            ).addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+            var icon_12c4536e91865a8662aa9773d84d4172 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e52d16b94140286217a1bb908e1edea = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_71368cb0a03631a318db63690cc5d8da = $(`<div id="html_71368cb0a03631a318db63690cc5d8da" style="width: 100.0%; height: 100.0%;"><b>FAST University</b><br>Origin</div>`)[0];
+                popup_8e52d16b94140286217a1bb908e1edea.setContent(html_71368cb0a03631a318db63690cc5d8da);
+            
+        
+
+        marker_098ed0c6e4f6f633b3828d07a516faf6.bindPopup(popup_8e52d16b94140286217a1bb908e1edea)
+        ;
+
+        
+    
+    
+            marker_098ed0c6e4f6f633b3828d07a516faf6.bindTooltip(
+                `<div>
+                     FAST University
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_098ed0c6e4f6f633b3828d07a516faf6.setIcon(icon_12c4536e91865a8662aa9773d84d4172);
+            
+    
+            var marker_9e81bfe28ddec231070445ec9df83350 = L.marker(
+                [33.6766, 73.0033],
+                {
+}
+            ).addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+            var icon_5d96d6a7f4d0eb68d5e7a430a339777f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f42dbee02c02fbf75636bdec8cfceca2 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_0ff7ed2a0152ed4f893bef51505262a0 = $(`<div id="html_0ff7ed2a0152ed4f893bef51505262a0" style="width: 100.0%; height: 100.0%;"><div style='font-size:13px;'><b>G-10 Markaz Stop</b><br><i>Regular Station</i><br><br><b>Feeder Routes (1):</b> FR-07<br><br><b>Member:</b> Member 22i-8772<br><b>Home:</b> G-10 Markaz, Islamabad<br><b>Route:</b> G-10 Markaz -> FR-07 -> NUST Metro Station -> FR-01 -> FAST University<br><b>Est. Time:</b> 28 min</div></div>`)[0];
+                popup_f42dbee02c02fbf75636bdec8cfceca2.setContent(html_0ff7ed2a0152ed4f893bef51505262a0);
+            
+        
+
+        marker_9e81bfe28ddec231070445ec9df83350.bindPopup(popup_f42dbee02c02fbf75636bdec8cfceca2)
+        ;
+
+        
+    
+    
+            marker_9e81bfe28ddec231070445ec9df83350.bindTooltip(
+                `<div>
+                     G-10 Markaz Stop
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e81bfe28ddec231070445ec9df83350.setIcon(icon_5d96d6a7f4d0eb68d5e7a430a339777f);
+            
+    
+            var marker_324ade2bc7df9da9001742f28bae124a = L.marker(
+                [33.6766, 73.0033],
+                {
+}
+            ).addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+            var icon_c04e2d1a75dc674f7a332b7f3a6fa0f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2de74eaeb6f1666c82e1fc072a70b392 = L.popup({
+  "maxWidth": 240,
+});
+
+        
+            
+                var html_d1beabe69140fca44e75c6569e8f41d9 = $(`<div id="html_d1beabe69140fca44e75c6569e8f41d9" style="width: 100.0%; height: 100.0%;"><b>Member 22i-8772</b><br><b>Home:</b> G-10 Markaz, Islamabad</div>`)[0];
+                popup_2de74eaeb6f1666c82e1fc072a70b392.setContent(html_d1beabe69140fca44e75c6569e8f41d9);
+            
+        
+
+        marker_324ade2bc7df9da9001742f28bae124a.bindPopup(popup_2de74eaeb6f1666c82e1fc072a70b392)
+        ;
+
+        
+    
+    
+            marker_324ade2bc7df9da9001742f28bae124a.bindTooltip(
+                `<div>
+                     Home: G-10 Markaz, Islamabad
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_324ade2bc7df9da9001742f28bae124a.setIcon(icon_c04e2d1a75dc674f7a332b7f3a6fa0f9);
+            
+    
+            var marker_6b5797a58f479a1366dd40db45bb49f8 = L.marker(
+                [33.6478, 72.9909],
+                {
+}
+            ).addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+            var icon_93afd084cc19e50264e2b55c426695a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "exchange",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6af1daf8b00f463f8d5bbbeb5a20b787 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_ecfa341ab993bdaa419faa1871ee75f6 = $(`<div id="html_ecfa341ab993bdaa419faa1871ee75f6" style="width: 100.0%; height: 100.0%;"><b>Transfer:</b> NUST Metro Station</div>`)[0];
+                popup_6af1daf8b00f463f8d5bbbeb5a20b787.setContent(html_ecfa341ab993bdaa419faa1871ee75f6);
+            
+        
+
+        marker_6b5797a58f479a1366dd40db45bb49f8.bindPopup(popup_6af1daf8b00f463f8d5bbbeb5a20b787)
+        ;
+
+        
+    
+    
+            marker_6b5797a58f479a1366dd40db45bb49f8.bindTooltip(
+                `<div>
+                     Transfer: NUST Metro Station
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6b5797a58f479a1366dd40db45bb49f8.setIcon(icon_93afd084cc19e50264e2b55c426695a2);
+            
+    
+            var poly_line_ee7689194a2e4357baebf5dd37e04bcd = L.polyline(
+                [[33.676797, 73.003154]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": "6,8", "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+            poly_line_ee7689194a2e4357baebf5dd37e04bcd.bindTooltip(
+                `<div>
+                     Walk/access to G-10 Markaz
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_906b40d6a6206c33989c329868ec5b88 = L.polyline(
+                [[33.676797, 73.003154], [33.676962, 73.003476], [33.676716, 73.003662], [33.67647, 73.003847], [33.676358, 73.003932], [33.67609, 73.004119], [33.675447, 73.004591], [33.674761, 73.005098], [33.673405, 73.006122], [33.672722, 73.006666], [33.672738, 73.006713], [33.672742, 73.006764], [33.672733, 73.006815], [33.672712, 73.00686], [33.673099, 73.007614], [33.673249, 73.007904], [33.673275, 73.007903], [33.673297, 73.007905], [33.673324, 73.007913], [33.673352, 73.00793], [33.673377, 73.007952], [33.673397, 73.007985], [33.673407, 73.008029], [33.673404, 73.008071], [33.673392, 73.008102], [33.673373, 73.008127], [33.673343, 73.008152], [33.673313, 73.008175], [33.673278, 73.008194], [33.673246, 73.008205], [33.673214, 73.008208], [33.673085, 73.008301], [33.672971, 73.008389], [33.67168, 73.009346], [33.6713, 73.009626], [33.670909, 73.009917], [33.670625, 73.010127], [33.670495, 73.010223], [33.668845, 73.011481], [33.668647, 73.011625], [33.668555, 73.011691], [33.668212, 73.011962], [33.667404, 73.01256], [33.66737, 73.012588], [33.667351, 73.012608], [33.667332, 73.012631], [33.667304, 73.012672], [33.667284, 73.0127], [33.667263, 73.012727], [33.667151, 73.01285], [33.667087, 73.012914], [33.667054, 73.012954], [33.667024, 73.012996], [33.667, 73.013041], [33.666981, 73.01308], [33.666959, 73.013132], [33.66694, 73.013192], [33.666925, 73.013263], [33.666917, 73.013364], [33.66692, 73.013438], [33.666927, 73.013493], [33.666969, 73.013827], [33.671205, 73.021848], [33.671565, 73.022442], [33.671758, 73.022923], [33.671982, 73.023351], [33.672084, 73.023567], [33.672175, 73.023766], [33.6722, 73.023835], [33.672204, 73.023893], [33.672194, 73.023952], [33.672158, 73.023985], [33.672115, 73.023991], [33.672051, 73.023954], [33.671996, 73.023868], [33.67175, 73.023324], [33.671621, 73.023082], [33.671299, 73.022638], [33.671071, 73.022145], [33.670881, 73.021775], [33.666432, 73.013285], [33.663067, 73.006857], [33.662706, 73.006226], [33.661885, 73.004679], [33.661733, 73.004365], [33.657137, 72.995626], [33.656879, 72.995153], [33.656784, 72.994965], [33.656503, 72.994413], [33.653693, 72.989131], [33.652919, 72.987652], [33.651591, 72.985079], [33.648867, 72.979849], [33.648244, 72.978627], [33.648018, 72.9785], [33.647971, 72.978481], [33.647903, 72.978465], [33.647838, 72.978454], [33.647755, 72.978459], [33.64767, 72.978479], [33.647584, 72.978514], [33.647397, 72.97863], [33.646111, 72.979598], [33.645952, 72.979731], [33.645971, 72.979824], [33.645964, 72.97992], [33.645931, 72.980008], [33.645969, 72.980126], [33.646007, 72.980246], [33.646056, 72.980357], [33.646106, 72.980472], [33.646134, 72.980549], [33.646142, 72.980572], [33.646173, 72.980675], [33.646196, 72.980824], [33.646215, 72.980971], [33.64621, 72.981138], [33.646158, 72.98155], [33.646104, 72.981997], [33.646076, 72.982156], [33.646002, 72.982655], [33.645884, 72.983525], [33.645812, 72.983997], [33.645623, 72.985056], [33.645616, 72.985113], [33.645613, 72.985165], [33.645598, 72.985268], [33.645611, 72.985274], [33.645623, 72.98528], [33.645635, 72.985287], [33.645646, 72.985295], [33.645658, 72.985303], [33.645669, 72.985312], [33.64568, 72.985321], [33.64569, 72.985331], [33.6457, 72.985341], [33.64571, 72.985352], [33.645719, 72.985364], [33.645728, 72.985376], [33.645736, 72.985388], [33.645744, 72.985401], [33.645752, 72.985414], [33.645759, 72.985428], [33.645765, 72.985442], [33.645771, 72.985456], [33.645777, 72.985471], [33.645782, 72.985485], [33.645786, 72.9855], [33.64579, 72.985516], [33.645794, 72.985531], [33.645796, 72.985547], [33.645799, 72.985563], [33.6458, 72.985578], [33.645801, 72.985594], [33.645802, 72.98561], [33.645802, 72.985626], [33.645801, 72.985642], [33.6458, 72.985658], [33.645798, 72.985674], [33.645796, 72.98569], [33.645793, 72.985705], [33.645789, 72.985721], [33.645785, 72.985736], [33.645781, 72.985751], [33.645776, 72.985766], [33.645929, 72.985871], [33.646066, 72.985979], [33.646277, 72.986184], [33.6464, 72.986368], [33.646625, 72.986703], [33.646751, 72.986926], [33.646874, 72.987179], [33.646961, 72.987377], [33.647027, 72.987544], [33.647104, 72.987784], [33.647161, 72.988013], [33.647206, 72.988218], [33.64725, 72.988476], [33.647289, 72.988814], [33.647293, 72.988868], [33.647303, 72.989014], [33.647312, 72.989244], [33.647289, 72.989565], [33.64726, 72.989807], [33.64723, 72.990006], [33.647223, 72.99005], [33.647264, 72.990063], [33.64732, 72.990107], [33.647392, 72.990159], [33.647439, 72.990219], [33.647448, 72.990249], [33.647457, 72.990282], [33.64745, 72.990375], [33.64743, 72.990477], [33.6475, 72.990506], [33.647519, 72.990525], [33.647529, 72.990546], [33.647533, 72.990571], [33.647531, 72.990598], [33.647482, 72.990769], [33.647383, 72.991117], [33.647368, 72.991161], [33.647358, 72.991175], [33.647348, 72.991181], [33.647337, 72.991184], [33.647328, 72.991185], [33.647316, 72.991184], [33.647236, 72.991128], [33.647155, 72.991325], [33.647139, 72.991357], [33.646885, 72.991219], [33.646804, 72.991406], [33.646545, 72.991937], [33.646282, 72.992377], [33.646152, 72.992575], [33.646041, 72.992715], [33.645866, 72.992939], [33.64584, 72.992977], [33.645802, 72.993042], [33.645833, 72.993074], [33.645895, 72.99319], [33.646099, 72.993574], [33.646448, 72.994232], [33.646879, 72.995086], [33.64708, 72.995472], [33.647173, 72.995649], [33.647318, 72.995933], [33.647941, 72.997127], [33.648242, 72.997714], [33.648604, 72.99839], [33.648903, 72.99898], [33.648946, 72.999054], [33.649028, 72.999198], [33.649291, 72.999659], [33.649358, 72.999806], [33.649597, 73.000804], [33.64974, 73.001142], [33.649808, 73.001283], [33.649883, 73.001442], [33.651576, 73.004659], [33.652232, 73.005887], [33.652647, 73.006674], [33.653579, 73.008434], [33.654209, 73.009649], [33.654576, 73.010356], [33.654903, 73.011012], [33.654964, 73.011126], [33.65487, 73.011194], [33.65373, 73.012038], [33.653614, 73.012124], [33.653299, 73.012358], [33.654901, 73.015482], [33.655223, 73.015244]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_24fb4aa74f5974391109bceabd2f1667);
+        
+    
+        var popup_e34cbb7225dce1b12474daff813daca1 = L.popup({
+  "maxWidth": 480,
+});
+
+        
+            
+                var html_67654bcd99d4a085c4965c76a7f8e23b = $(`<div id="html_67654bcd99d4a085c4965c76a7f8e23b" style="width: 100.0%; height: 100.0%;"><b>Member:</b> Member 22i-8772<br><b>Route:</b> G-10 Markaz -> FR-07 -> NUST Metro Station -> FR-01 -> FAST University<br><b>Est. Time:</b> 28 min<br><br><b>Route FR-07 (Forward):</b><br>PIMS Hospital &rarr; Children Hospital &rarr; NORI Hospital &rarr; Dental Hospital &rarr; G-8 Markaz &rarr; Development Park &rarr; Chaman Metro Station &rarr; G-9/ &rarr; Karachi Company &rarr; G-9 Markaz &rarr; Police Flats &rarr; College Morh &rarr; G-10 Markaz &rarr; PHA Flats &rarr; Tanki Stop &rarr; G-10/G- &rarr; Institute of Modern Studies &rarr; G-11 Markaz &rarr; Mehrabad &rarr; Nust Metro Station &rarr; Bar Council &rarr; A.K Bari Road &rarr; Police Foundation Metro Station<br><br><b>Route FR-01 (Forward):</b><br>Nust Metro Station &rarr; Police Foundation Metro Station &rarr; NPA Stop &rarr; Islamic University &rarr; FAST University &rarr; PAEC General Hospital &rarr; IMC Hospital &rarr; Metro CNC &rarr; Sabzi Mandi &rarr; Mandi Morh &rarr; Kurang Road Stop &rarr; IESCO &rarr; PTCL I- &rarr; Sui Gas Stop &rarr; OGTI Stop &rarr; CDA Complain Center &rarr; MCI Model School<br><br></div>`)[0];
+                popup_e34cbb7225dce1b12474daff813daca1.setContent(html_67654bcd99d4a085c4965c76a7f8e23b);
+            
+        
+
+        poly_line_906b40d6a6206c33989c329868ec5b88.bindPopup(popup_e34cbb7225dce1b12474daff813daca1)
+        ;
+
+        
+    
+    
+            poly_line_906b40d6a6206c33989c329868ec5b88.bindTooltip(
+                `<div>
+                     G-10 Markaz -> FR-07 -> NUST Metro Station -> FR-01 -> FAST University
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            map_24fb4aa74f5974391109bceabd2f1667.fitBounds(
+                [[33.642799999999994, 72.9859], [33.6816, 73.02019999999999]],
+                {}
+            );
+        
+</script>
+</html>

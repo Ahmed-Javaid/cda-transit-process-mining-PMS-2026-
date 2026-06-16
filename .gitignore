@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files — keep routes.csv and event_log.xes tracked (pre-generated)
+# Uncomment the lines below if you want to exclude them from Git:
+# data/routes.csv
+# data/event_log.xes
+
+# Downloaded CDA route PDFs (large — regenerate with task1_data_extraction.py)
+data/pdfs/
+
+# Large reference map PDF (download separately from CDA website if needed)
+docs/Transit-Map-Islamabad-V-08.pdf
+
+# Logs
+*.log
